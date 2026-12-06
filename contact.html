@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="el"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Επικοινωνία — Δρ. Σοφία Καραγεωργοπούλου</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#20364D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#041D33',
+        'deep-navy': '#20364D',
+        'muted-teal': '#527F80',
+        'secondary': '#386667',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#BCEBEC',
+        'on-secondary-container': '#002021',
+        'warm-ivory': '#F8F6F2',
+        'soft-beige': '#EAE4DC',
+        'pure-white': '#FFFFFF',
+        'dark-charcoal': '#29333D',
+        'surface': '#F8F6F2',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F2F0EC',
+        'surface-container': '#EAE4DC',
+        'surface-container-high': '#E4E2DE',
+        'on-surface': '#29333D',
+        'on-surface-variant': '#474744',
+        'outline': '#777774',
+        'outline-variant': '#C8C6C3',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Noto Serif"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '350ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header & Navigation -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant/50">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-md">
+      <a href="../home-desktop/HomepageDesktop.html" class="flex flex-col shrink-0 group">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary group-hover:text-secondary transition-colors duration-state-change">Δρ. Σοφία Καραγεωργοπούλου</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Παθολόγος – Ογκολόγος | MD, PhD</span>
+      </a>
+
+      <nav aria-label="Κύρια πλοήγηση" class="flex items-center gap-gutter-lg">
+        <a href="../home-desktop/HomepageDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Αρχική</a>
+        <a href="../physician-desktop/PhysicianDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Η Ιατρός</a>
+        <a href="../expertise-desktop/ExpertiseDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Τομείς Εξειδίκευσης</a>
+        <a href="../approaches-desktop/ApproachesDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Θεραπευτικές Προσεγγίσεις</a>
+        <a href="../articles-desktop/ArticlesDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Ενημέρωση &amp; Άρθρα</a>
+        <a href="../contact-desktop/ContactDesktop.html" aria-current="page" class="font-label text-label-md text-primary font-semibold border-b-2 border-primary pb-0.5 whitespace-nowrap">Επικοινωνία</a>
+      </nav>
+
+      <a href="#appointment" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change shrink-0 whitespace-nowrap">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Κλείστε ραντεβού</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="py-section bg-surface-container-low border-b border-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-px bg-muted-teal"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Ιατρείο &amp; Γραμματεία</span>
+        </div>
+        <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-primary">Επικοινωνία</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+          Είμαστε στη διάθεσή σας για τον προγραμματισμό του ραντεβού σας και πληροφορίες πρόσβασης στη Γενική Κλινική ΙΑΣΩ.
+        </p>
+      </div>
+    </section>
+
+    <section id="appointment" class="py-section-lg bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-5 flex flex-col gap-gutter-lg">
+          <div class="bg-surface-container-low rounded-md p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-md">
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-muted-teal mt-0.5" aria-hidden="true">location_on</span>
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-primary">Γ΄ Κλινική Παθολογικής Ογκολογίας — ΙΑΣΩ</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">ΙΑΣΩ Γενική Κλινική, Λεωφόρος Κηφισίας 37–39, 151 23, Μαρούσι, Αθήνα</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-muted-teal mt-0.5" aria-hidden="true">call</span>
+              <div class="flex flex-col gap-1">
+                <p data-design-text-token="label-md" class="font-label text-label-md text-primary">Τηλέφωνα Επικοινωνίας</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Γραμματεία Κλινικής: <a href="tel:2106383017" class="text-secondary font-medium hover:underline">210 638 3017</a></p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Τηλεφωνικό Κέντρο ΙΑΣΩ: <a href="tel:2106184000" class="text-secondary font-medium hover:underline">210 618 4000</a></p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Κινητό: <a href="tel:6977694475" class="text-secondary font-medium hover:underline">6977 694475</a></p>
+                <div class="flex flex-wrap gap-gutter-sm pt-2">
+                  <a href="tel:2106383017" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/60 font-label text-label-sm text-primary hover:border-secondary transition-colors">
+                    <span class="material-symbols-outlined text-label-lg text-secondary" aria-hidden="true">call</span>
+                    <span>Κλήση Γραμματείας</span>
+                  </a>
+                  <a href="tel:6977694475" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/60 font-label text-label-sm text-primary hover:border-secondary transition-colors">
+                    <span class="material-symbols-outlined text-label-lg text-secondary" aria-hidden="true">smartphone</span>
+                    <span>Κλήση Κινητού</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-muted-teal mt-0.5" aria-hidden="true">mail</span>
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-primary">Email</p>
+                <a href="mailto:skarageorgopoulou@iaso.gr" data-design-text-token="body-sm" class="font-body text-body-sm text-secondary font-medium hover:underline">skarageorgopoulou@iaso.gr</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-muted-teal mt-0.5" aria-hidden="true">schedule</span>
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-primary">Ωράριο</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Δευτέρα – Παρασκευή, κατόπιν προγραμματισμένου ραντεβού</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-muted-teal mt-0.5" aria-hidden="true">accessible</span>
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-primary">Πρόσβαση &amp; Προσβασιμότητα</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Πλήρης πρόσβαση ΑΜΕΑ, υπόγειος χώρος στάθμευσης στην κλινική και εύκολη πρόσβαση από Λεωφ. Κηφισίας.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Card -->
+          <a href="https://maps.google.com/?q=ΙΑΣΩ+Γενική+Κλινική+Λεωφ.+Κηφισίας+37-39+Μαρούσι" target="_blank" rel="noopener noreferrer" class="rounded-md bg-surface-container border border-outline-variant/50 hover:border-secondary/60 transition-colors h-48 flex flex-col items-center justify-center gap-gutter-xs text-center p-gutter-lg group">
+            <span class="material-symbols-outlined text-muted-teal text-headline-md" aria-hidden="true">map</span>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-primary">ΙΑΣΩ Γενική Κλινική — Λεωφ. Κηφισίας 37–39, Μαρούσι</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary group-hover:underline">Άνοιγμα στον Χάρτη Google Maps →</span>
+          </a>
+        </div>
+
+        <div class="col-span-7 bg-surface-container-lowest rounded-lg p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Αίτημα Ραντεβού</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Συμπληρώστε τα στοιχεία επικοινωνίας σας και η γραμματεία της Γ΄ Κλινικής Παθολογικής Ογκολογίας θα επικοινωνήσει μαζί σας.
+            </p>
+          </div>
+
+          <form class="flex flex-col gap-gutter-md" onsubmit="event.preventDefault(); document.getElementById(&#39;contact-confirm-desktop&#39;).classList.remove(&#39;hidden&#39;);">
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">Ονοματεπώνυμο</span>
+                <input type="text" required placeholder="π.χ. Ελένη Κωνσταντίνου" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-gutter-md py-3 text-body-md">
+              </label>
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary">Τηλέφωνο επικοινωνίας</span>
+                <input type="tel" required inputmode="tel" placeholder="690 000 0000" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-gutter-md py-3 text-body-md">
+              </label>
+            </div>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary">Email επικοινωνίας</span>
+              <input type="email" required inputmode="email" placeholder="name@example.gr" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-gutter-md py-3 text-body-md">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary">Επιθυμητό διάστημα επικοινωνίας</span>
+              <textarea rows="3" placeholder="Πρωινές ή απογευματινές ώρες..." class="w-full rounded bg-surface-container-lowest border border-outline-variant px-gutter-md py-3 text-body-md"></textarea>
+            </label>
+
+            <div class="bg-surface-container-low rounded p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-muted-teal text-title-md mt-0.5" aria-hidden="true">verified_user</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Παρακαλούμε μην αποστέλλετε ιατρικά έγγραφα, διαγνώσεις ή ευαίσθητα προσωπικά δεδομένα υγείας μέσω της φόρμας.
+              </p>
+            </div>
+
+            <div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-primary text-on-primary hover:bg-secondary transition-colors">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Αποστολή αιτήματος ραντεβού</span>
+              </button>
+            </div>
+
+            <div id="contact-confirm-desktop" class="hidden rounded bg-secondary-container text-on-secondary-container p-gutter-md">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm">Το αίτημά σας καταχωρήθηκε. Η γραμματεία θα επικοινωνήσει μαζί σας σύντομα.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legal & Medical Disclaimer Sections -->
+    <section class="py-section bg-surface-container-low border-t border-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-3 gap-gutter-lg">
+        <div id="privacy" class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Πολιτική Απορρήτου</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Τα στοιχεία επικοινωνίας που υποβάλλονται μέσω της φόρμας ραντεβού χρησιμοποιούνται αποκλειστικά για τον προγραμματισμό της επίσκεψής σας, σύμφωνα με τον Γενικό Κανονισμό Προστασίας Δεδομένων (GDPR).
+          </p>
+        </div>
+        <div id="cookies" class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Πολιτική Cookies</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Ο ιστότοπος χρησιμοποιεί μόνο τα τεχνικώς απαραίτητα cookies για τη σωστή λειτουργία, την ασφάλεια και την απρόσκοπτη πλοήγηση στις σελίδες του.
+          </p>
+        </div>
+        <div id="disclaimer" class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Ιατρική Αποποίηση Ευθύνης</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Το περιεχόμενο του ιστοτόπου έχει αποκλειστικά ενημερωτικό χαρακτήρα και δεν υποκαθιστά την ιατρική συμβουλή, τη διάγνωση ή την εξατομικευμένη κλινική εκτίμηση.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-primary text-on-primary border-t border-on-primary/10">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-section-sm grid grid-cols-12 gap-gutter-xl">
+      <div class="col-span-5 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">Δρ. Σοφία Καραγεωργοπούλου</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">Παθολόγος – Ογκολόγος | MD, PhD<br>Ιδρύτρια &amp; Διευθύντρια Γ΄ Κλινικής Παθολογικής Ογκολογίας – ΙΑΣΩ</p>
+      </div>
+      <div class="col-span-3 flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-secondary-container mb-gutter-xs">Πλοήγηση</span>
+        <a href="../home-desktop/HomepageDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Αρχική</a>
+        <a href="../physician-desktop/PhysicianDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Η Ιατρός</a>
+        <a href="../expertise-desktop/ExpertiseDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Τομείς Εξειδίκευσης</a>
+        <a href="../approaches-desktop/ApproachesDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Θεραπευτικές Προσεγγίσεις</a>
+        <a href="../articles-desktop/ArticlesDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Ενημέρωση &amp; Άρθρα</a>
+        <a href="../contact-desktop/ContactDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Επικοινωνία</a>
+      </div>
+      <div class="col-span-4 flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-secondary-container mb-gutter-xs">Επικοινωνία &amp; Νομικά</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">Λεωφ. Κηφισίας 37–39, 151 23 Μαρούσι</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">Γραμματεία: 210 638 3017 · Κινητό: 6977 694475</p>
+        <div class="flex flex-wrap gap-gutter-md pt-gutter-sm">
+          <a href="#privacy" class="font-body text-body-sm text-on-primary/80 underline">Πολιτική Απορρήτου</a>
+          <a href="#cookies" class="font-body text-body-sm text-on-primary/80 underline">Πολιτική Cookies</a>
+          <a href="#disclaimer" class="font-body text-body-sm text-on-primary/80 underline">Ιατρική Αποποίηση Ευθύνης</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-on-primary/15">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-md">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary/70">Το ενημερωτικό ιατρικό περιεχόμενο δεν υποκαθιστά την ιατρική συμβουλή.</p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary/70 shrink-0">Built by MasterEat – Digital Growth &amp; Web Solutions</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="el"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ενημέρωση &amp; Άρθρα — Δρ. Σοφία Καραγεωργοπούλου</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#20364D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#041D33',
+        'deep-navy': '#20364D',
+        'muted-teal': '#527F80',
+        'secondary': '#386667',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#BCEBEC',
+        'on-secondary-container': '#002021',
+        'warm-ivory': '#F8F6F2',
+        'soft-beige': '#EAE4DC',
+        'pure-white': '#FFFFFF',
+        'dark-charcoal': '#29333D',
+        'surface': '#F8F6F2',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F2F0EC',
+        'surface-container': '#EAE4DC',
+        'surface-container-high': '#E4E2DE',
+        'on-surface': '#29333D',
+        'on-surface-variant': '#474744',
+        'outline': '#777774',
+        'outline-variant': '#C8C6C3',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Noto Serif"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '350ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header & Navigation -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant/50">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-md">
+      <a href="../home-desktop/HomepageDesktop.html" class="flex flex-col shrink-0 group">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary group-hover:text-secondary transition-colors duration-state-change">Δρ. Σοφία Καραγεωργοπούλου</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Παθολόγος – Ογκολόγος | MD, PhD</span>
+      </a>
+
+      <nav aria-label="Κύρια πλοήγηση" class="flex items-center gap-gutter-lg">
+        <a href="../home-desktop/HomepageDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Αρχική</a>
+        <a href="../physician-desktop/PhysicianDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Η Ιατρός</a>
+        <a href="../expertise-desktop/ExpertiseDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Τομείς Εξειδίκευσης</a>
+        <a href="../approaches-desktop/ApproachesDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Θεραπευτικές Προσεγγίσεις</a>
+        <a href="../articles-desktop/ArticlesDesktop.html" aria-current="page" class="font-label text-label-md text-primary font-semibold border-b-2 border-primary pb-0.5 whitespace-nowrap">Ενημέρωση &amp; Άρθρα</a>
+        <a href="../contact-desktop/ContactDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Επικοινωνία</a>
+      </nav>
+
+      <a href="../contact-desktop/ContactDesktop.html#appointment" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change shrink-0 whitespace-nowrap">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Κλείστε ραντεβού</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="py-section bg-surface-container-low border-b border-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-px bg-muted-teal"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Επιστημονική Ενημέρωση Ασθενών</span>
+        </div>
+        <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-primary">Ενημέρωση &amp; Άρθρα</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+          Έγκυρη ενημέρωση γύρω από την πρόληψη, τις μορφές καρκίνου, τις σύγχρονες θεραπευτικές επιλογές και τη στήριξη των ασθενών.
+        </p>
+
+        <!-- Disclaimer -->
+        <div class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant/50 flex items-start gap-gutter-sm max-w-3xl">
+          <span class="material-symbols-outlined text-muted-teal mt-0.5" aria-hidden="true">info</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Το διαδικτυακό ενημερωτικό περιεχόμενο δεν υποκαθιστά την ιατρική συμβουλή ή την εξατομικευμένη κλινική εκτίμηση από τον θεράποντα ιατρό.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filters & Search -->
+    <section class="py-gutter-lg bg-surface border-b border-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <div class="relative flex-1 max-w-md">
+            <span class="material-symbols-outlined text-muted-teal absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="article-search-desktop" type="search" oninput="searchArticles(this.value)" placeholder="Αναζήτηση άρθρων, δημοσιεύσεων ή βίντεο..." aria-label="Αναζήτηση άρθρων" class="w-full rounded-full bg-surface-container-lowest border border-outline-variant pl-11 pr-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-1 focus:ring-primary">
+          </div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">10 Θεματικές Κατηγορίες</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist" aria-label="Κατηγορίες άρθρων">
+          <button type="button" onclick="filterArticles(&#39;all&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-primary text-on-primary font-label text-label-md">Όλα</button>
+          <button type="button" onclick="filterArticles(&#39;breast&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Καρκίνος του Μαστού</button>
+          <button type="button" onclick="filterArticles(&#39;gyn&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Γυναικολογικός Καρκίνος</button>
+          <button type="button" onclick="filterArticles(&#39;prevention&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Πρόληψη &amp; Έγκαιρη Διάγνωση</button>
+          <button type="button" onclick="filterArticles(&#39;treatments&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Σύγχρονες Θεραπείες</button>
+          <button type="button" onclick="filterArticles(&#39;genetics&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Γενετική &amp; Κληρονομικότητα</button>
+          <button type="button" onclick="filterArticles(&#39;precision&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Ιατρική Ακριβείας</button>
+          <button type="button" onclick="filterArticles(&#39;developments&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Επιστημονικές Εξελίξεις</button>
+          <button type="button" onclick="filterArticles(&#39;publications&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Επιστημονικές Δημοσιεύσεις</button>
+          <button type="button" onclick="filterArticles(&#39;media&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Συνεντεύξεις &amp; Βίντεο</button>
+          <button type="button" onclick="filterArticles(&#39;qol&#39;, this)" class="filter-btn px-gutter-md py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high font-label text-label-md">Ποιότητα Ζωής &amp; Υποστήριξη Ασθενών</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Articles, Publications, Videos & Interviews Grid -->
+    <section class="py-section-lg bg-surface">
+      <div id="articles-grid" class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-3 gap-gutter-lg items-stretch">
+
+        <!-- Educational Article 1 -->
+        <article data-category="precision" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-surface-container-lowest rounded-md overflow-hidden border border-outline-variant/40 flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDU20DdYBHM9lTX1-PYX4zelyLwkm6DrbaIjHoWaGgC5843oKZ4vAbge_XavZV-UIPjSTGk2lXtJ8USODNW6k0JwOIyYaDmlP42P2itCDJAf9B2KkIUU0nme3RvAuKip1GtBuCmlXnzF6QQJ4GKeJEz48yfYcX9W0dcmQUrPmRavtZ32TIYRMjnRXItQcc7CuOcmMAPSeGbnORCFYC4y60m2XAR0O6xKdP5e_xQwn6fFhcVedhbj-eTgapVibMI-IFEvUBMVX7t" alt="Εξατομικευμένη θεραπεία στην ογκολογία" class="w-full h-44 object-cover">
+          <div class="p-gutter-xl flex flex-col flex-1 gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Ιατρική Ακριβείας</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary bg-surface-container px-2.5 py-0.5 rounded-full">Εκπαιδευτικό Άρθρο</span>
+            </div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Τι είναι η εξατομικευμένη θεραπεία στην ογκολογία;</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+              Πώς η μοριακή ταυτοποίηση, η ανάλυση NGS και οι βιοδείκτες καθοδηγούν τον σύγχρονο θεραπευτικό σχεδιασμό.
+            </p>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Ενημερωτικό Άρθρο</span>
+              <a href="../article-detail-desktop/ArticleDetailDesktop.html" class="font-label text-label-md text-primary hover:text-secondary">Ανάγνωση →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Educational Article 2 -->
+        <article data-category="treatments" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-surface-container-lowest rounded-md overflow-hidden border border-outline-variant/40 flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbGIgzVlfDGgDydH9JvlwLpC_yeh94xqEIqUU7NHOpwAelT3FGNwtTuNQ0xkR32LYgfOIeQPUm-DAdrWiuzIvrq8e83LSTW1uYjdLx8uRnakhroAKWqFL6wdKmxN694nooYDWCGSC-YXBb_eFPzQ-md4VXe8FCKVwkzhi2fxqYsU807iUxTzuO9qdfxVK4GUGREOE3FxLsjvj2KZJmhR4IDtoUad-CgWtB03QhGOYU6lHkrDed0ZiDrokcFXNTmA" alt="Ανοσοθεραπεία" class="w-full h-44 object-cover">
+          <div class="p-gutter-xl flex flex-col flex-1 gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Σύγχρονες Θεραπείες</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary bg-surface-container px-2.5 py-0.5 rounded-full">Εκπαιδευτικό Άρθρο</span>
+            </div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Ανοσοθεραπεία: Μια σύγχρονη θεραπευτική προσέγγιση</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+              Βασικές αρχές λειτουργίας της ανοσοθεραπείας και ο ρόλος της στην αντιμετώπιση συμπαγών όγκων.
+            </p>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Ενημερωτικό Άρθρο</span>
+              <a href="../article-detail-desktop/ArticleDetailDesktop.html" class="font-label text-label-md text-primary hover:text-secondary">Ανάγνωση →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Educational Article 3 -->
+        <article data-category="prevention" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-surface-container-lowest rounded-md overflow-hidden border border-outline-variant/40 flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVBFQpGc_ztkuLdcqgwA_jPHSYrDRSDzqJAkOfSMxm9aPPW9Lo5nJl9lLek98LGpsCaSIBUA9PrKrSXY6hfy3JfxoWplYy_PIeuuS_8ORK1xoTPom-p9u-kztnfHVGdZceoLhVjXGS3xE8XKydimvd1mYx7Yp_PveFKluC4QZ6L9_tLzAJpCuKqmHEStGap7R_4Op7sJ3Ps9wYX4zRzdvDBn18EubqlVlH1Fuu_npXBj261t_aCVwI3sP6mw" alt="Πρόληψη και έγκαιρη διάγνωση" class="w-full h-44 object-cover">
+          <div class="p-gutter-xl flex flex-col flex-1 gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Πρόληψη &amp; Έγκαιρη Διάγνωση</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary bg-surface-container px-2.5 py-0.5 rounded-full">Εκπαιδευτικό Άρθρο</span>
+            </div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Η σημασία της πρόληψης και της έγκαιρης διάγνωσης</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+              Ο προληπτικός έλεγχος και η έγκαιρη ιατρική αξιολόγηση ως θεμέλια της σύγχρονης ογκολογικής φροντίδας.
+            </p>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Ενημερωτικό Άρθρο</span>
+              <a href="../article-detail-desktop/ArticleDetailDesktop.html" class="font-label text-label-md text-primary hover:text-secondary">Ανάγνωση →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Scientific Publication Card (PubMed) -->
+        <article data-category="publications" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-surface-container-low rounded-md p-gutter-xl border border-outline-variant/50 flex flex-col h-full gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Επιστημονικές Δημοσιεύσεις</span>
+            <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary bg-surface-container-lowest px-2.5 py-0.5 rounded-full border border-outline-variant/40">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">article</span>
+              PubMed
+            </span>
+          </div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Διεθνείς Επιστημονικές Δημοσιεύσεις (PubMed)</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+            Πρόσβαση στις δημοσιευμένες κλινικές και ερευνητικές εργασίες της Δρ. Σοφίας Καραγεωργοπούλου στο διεθνές ευρετήριο PubMed και στο ResearchGate.
+          </p>
+          <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm border-t border-outline-variant/30">
+            <a href="https://pubmed.ncbi.nlm.nih.gov/40805239/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-primary hover:text-secondary underline">PMID: 40805239</a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/24010542/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-primary hover:text-secondary underline">PMID: 24010542</a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/40359872/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-primary hover:text-secondary underline">PMID: 40359872</a>
+            <a href="https://www.researchgate.net/profile/Sofia-Karageorgopoulou" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-primary hover:text-secondary underline">ResearchGate →</a>
+          </div>
+        </article>
+
+        <!-- Video Presentation Card (YouTube) -->
+        <article data-category="media" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-primary text-on-primary rounded-md p-gutter-xl flex flex-col h-full gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-container">Συνεντεύξεις &amp; Βίντεο</span>
+            <span class="inline-flex items-center gap-1 font-label text-label-sm text-on-primary bg-on-primary/15 px-2.5 py-0.5 rounded-full">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">play_circle</span>
+              Βίντεο
+            </span>
+          </div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">Επιστημονικές Παρουσιάσεις &amp; Ομιλίες (YouTube)</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80 flex-1">
+            Παρακολουθήστε επιλεγμένες ιατρικές ομιλίες και ενημερωτικές παρουσιάσεις της ιατρού για τις σύγχρονες εξελίξεις στην ογκολογία.
+          </p>
+          <div class="flex flex-wrap gap-gutter-md pt-gutter-sm border-t border-on-primary/15">
+            <a href="https://www.youtube.com/watch?v=pw2DmaizSRA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-md text-secondary-container hover:text-on-primary underline">
+              <span>Παρουσίαση 1</span>
+              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+            </a>
+            <a href="https://www.youtube.com/watch?v=JjMiWxg1tj8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-md text-secondary-container hover:text-on-primary underline">
+              <span>Παρουσίαση 2</span>
+              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- External Interview Card -->
+        <article data-category="media" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-surface-container-low rounded-md p-gutter-xl border border-outline-variant/50 flex flex-col h-full gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Συνεντεύξεις &amp; Βίντεο</span>
+            <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary bg-surface-container-lowest px-2.5 py-0.5 rounded-full border border-outline-variant/40">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>
+              Συνέντευξη
+            </span>
+          </div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Συνέντευξη στο Hellenic Medical Review &amp; Προφίλ ΙΑΣΩ</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+            Συνοπτική παρουσίαση και εξωτερικοί σύνδεσμοι προς δημοσιευμένες συνεντεύξεις και το επίσημο κλινικό προφίλ στον Όμιλο ΙΑΣΩ.
+          </p>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+            <a href="https://www.hellenicmedicalreview.gr/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-primary hover:text-secondary underline">Hellenic Medical Review →</a>
+            <a href="https://www.iaso.gr/geniki-kliniki/ypiresies/ogkologiko-kentro/pathologiki-ogkologia-ximeiotherapeia/g-kliniki" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-primary hover:text-secondary underline">ΙΑΣΩ Κλινική →</a>
+          </div>
+        </article>
+
+        <!-- Educational Article 4: Breast Cancer -->
+        <article data-category="breast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col h-full gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Καρκίνος του Μαστού</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary bg-surface-container px-2.5 py-0.5 rounded-full">Εκπαιδευτικό Άρθρο</span>
+          </div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Ο ρόλος των βιοδεικτών στον καρκίνο του μαστού</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+            Πώς οι ορμονικοί υποδοχείς (ER/PR), ο δείκτης HER2 και οι γονιδιακές υπογραφές διαμορφώνουν την εξατομικευμένη αγωγή.
+          </p>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Ενημερωτικό Άρθρο</span>
+            <a href="../article-detail-desktop/ArticleDetailDesktop.html" class="font-label text-label-md text-primary hover:text-secondary">Ανάγνωση →</a>
+          </div>
+        </article>
+
+        <!-- Educational Article 5: Gynecologic & Genetics -->
+        <article data-category="gyn genetics" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col h-full gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Γυναικολογικός &amp; Γενετική</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary bg-surface-container px-2.5 py-0.5 rounded-full">Εκπαιδευτικό Άρθρο</span>
+          </div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Κληρονομικότητα, BRCA1/2 και γυναικολογικός καρκίνος</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+            Η σημασία του γονιδιακού ελέγχου και της γενετικής συμβουλευτικής για την πρόληψη και τη στοχευμένη θεραπεία.
+          </p>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Ενημερωτικό Άρθρο</span>
+            <a href="../article-detail-desktop/ArticleDetailDesktop.html" class="font-label text-label-md text-primary hover:text-secondary">Ανάγνωση →</a>
+          </div>
+        </article>
+
+        <!-- Educational Article 6: Quality of Life & Developments -->
+        <article data-category="qol developments" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="article-card bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col h-full gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Ποιότητα Ζωής &amp; Υποστήριξη</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary bg-surface-container px-2.5 py-0.5 rounded-full">Εκπαιδευτικό Άρθρο</span>
+          </div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Υποστηρικτική φροντίδα &amp; ποιότητα ζωής κατά τη θεραπεία</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant flex-1">
+            Πρακτικές κατευθύνσεις για τη διατήρηση της καθημερινότητας, τη διατροφή και την ψυχοκοινωνική στήριξη του ασθενούς.
+          </p>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant/30">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Ενημερωτικό Άρθρο</span>
+            <a href="../article-detail-desktop/ArticleDetailDesktop.html" class="font-label text-label-md text-primary hover:text-secondary">Ανάγνωση →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-primary text-on-primary border-t border-on-primary/10">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-section-sm grid grid-cols-12 gap-gutter-xl">
+      <div class="col-span-5 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">Δρ. Σοφία Καραγεωργοπούλου</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">Παθολόγος – Ογκολόγος | MD, PhD<br>Ιδρύτρια &amp; Διευθύντρια Γ΄ Κλινικής Παθολογικής Ογκολογίας – ΙΑΣΩ</p>
+      </div>
+      <div class="col-span-3 flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-secondary-container mb-gutter-xs">Πλοήγηση</span>
+        <a href="../home-desktop/HomepageDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Αρχική</a>
+        <a href="../physician-desktop/PhysicianDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Η Ιατρός</a>
+        <a href="../expertise-desktop/ExpertiseDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Τομείς Εξειδίκευσης</a>
+        <a href="../approaches-desktop/ApproachesDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Θεραπευτικές Προσεγγίσεις</a>
+        <a href="../articles-desktop/ArticlesDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Ενημέρωση &amp; Άρθρα</a>
+        <a href="../contact-desktop/ContactDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Επικοινωνία</a>
+      </div>
+      <div class="col-span-4 flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-secondary-container mb-gutter-xs">Επικοινωνία &amp; Νομικά</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">Λεωφ. Κηφισίας 37–39, 151 23 Μαρούσι</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">
+          Γραμματεία: <a href="tel:2106383017" class="hover:text-on-primary underline">210 638 3017</a> · Κινητό: <a href="tel:6977694475" class="hover:text-on-primary underline">6977 694475</a>
+        </p>
+        <div class="flex flex-wrap gap-gutter-md pt-gutter-sm">
+          <a href="../contact-desktop/ContactDesktop.html#privacy" class="font-body text-body-sm text-on-primary/80 underline">Πολιτική Απορρήτου</a>
+          <a href="../contact-desktop/ContactDesktop.html#cookies" class="font-body text-body-sm text-on-primary/80 underline">Πολιτική Cookies</a>
+          <a href="../contact-desktop/ContactDesktop.html#disclaimer" class="font-body text-body-sm text-on-primary/80 underline">Ιατρική Αποποίηση Ευθύνης</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-on-primary/15">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-md">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary/70">Το ενημερωτικό ιατρικό περιεχόμενο δεν υποκαθιστά την εξατομικευμένη ιατρική συμβουλή.</p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary/70 shrink-0">Built by MasterEat – Digital Growth &amp; Web Solutions</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function filterArticles(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(function (el) {
+        el.classList.remove('bg-primary', 'text-on-primary');
+        el.classList.add('bg-surface-container', 'text-on-surface');
+      });
+      btn.classList.remove('bg-surface-container', 'text-on-surface');
+      btn.classList.add('bg-primary', 'text-on-primary');
+      document.querySelectorAll('.article-card').forEach(function (card) {
+        var cats = (card.dataset.category || '').split(' ');
+        if (category === 'all' || cats.indexOf(category) !== -1) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+    function searchArticles(query) {
+      var q = query.trim().toLowerCase();
+      document.querySelectorAll('.article-card').forEach(function (card) {
+        var text = card.textContent.toLowerCase();
+        if (!q || text.indexOf(q) !== -1) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

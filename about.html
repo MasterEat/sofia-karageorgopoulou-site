@@ -1,0 +1,391 @@
+<!DOCTYPE html><html lang="el"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Η Ιατρός — Δρ. Σοφία Καραγεωργοπούλου</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#20364D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#041D33',
+        'deep-navy': '#20364D',
+        'muted-teal': '#527F80',
+        'secondary': '#386667',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#BCEBEC',
+        'on-secondary-container': '#002021',
+        'warm-ivory': '#F8F6F2',
+        'soft-beige': '#EAE4DC',
+        'pure-white': '#FFFFFF',
+        'dark-charcoal': '#29333D',
+        'surface': '#F8F6F2',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F2F0EC',
+        'surface-container': '#EAE4DC',
+        'surface-container-high': '#E4E2DE',
+        'on-surface': '#29333D',
+        'on-surface-variant': '#474744',
+        'outline': '#777774',
+        'outline-variant': '#C8C6C3',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Noto Serif"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '350ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header & Navigation -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant/50">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-md">
+      <a href="../home-desktop/HomepageDesktop.html" class="flex flex-col shrink-0 group">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary group-hover:text-secondary transition-colors duration-state-change">Δρ. Σοφία Καραγεωργοπούλου</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Παθολόγος – Ογκολόγος | MD, PhD</span>
+      </a>
+
+      <nav aria-label="Κύρια πλοήγηση" class="flex items-center gap-gutter-lg">
+        <a href="../home-desktop/HomepageDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Αρχική</a>
+        <a href="../physician-desktop/PhysicianDesktop.html" aria-current="page" class="font-label text-label-md text-primary font-semibold border-b-2 border-primary pb-0.5 whitespace-nowrap">Η Ιατρός</a>
+        <a href="../expertise-desktop/ExpertiseDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Τομείς Εξειδίκευσης</a>
+        <a href="../approaches-desktop/ApproachesDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Θεραπευτικές Προσεγγίσεις</a>
+        <a href="../articles-desktop/ArticlesDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Ενημέρωση &amp; Άρθρα</a>
+        <a href="../contact-desktop/ContactDesktop.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Επικοινωνία</a>
+      </nav>
+
+      <!-- COMPONENT: button-primary -->
+      <a href="../contact-desktop/ContactDesktop.html#appointment" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change shrink-0 whitespace-nowrap">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Κλείστε ραντεβού</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Page Intro + Portrait -->
+    <section class="py-section-lg bg-surface-container-low border-b border-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-5">
+          <div class="rounded-lg overflow-hidden bg-surface-container-lowest border border-outline-variant/40 p-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrALziZCyOeXdzByE2S7_1g0_vNRGQgREYVny3mb5EFdUY5sRr8qTxF4_y3TeMjrDkWLd4JZuL8RBrTK1ulQa89Dc0T93n2zWJGjEafELKZ66Ej8au_WOgeRSyICMzVGij0uBYIM3mkuW60QqDLukyQvxhN5tPQF7CKKsiyJfZEZE_pEp8LNHkFIxC9kihZzeTfJwl52sj64ZliAain2u1vUaEeta3b5jYho5L8TTqbefRbMeoIDkRHzGd0" alt="Δρ. Σοφία Καραγεωργοπούλου, Παθολόγος – Ογκολόγος, MD, PhD" class="w-full aspect-square object-cover object-top rounded-md">
+          </div>
+        </div>
+
+        <div class="col-span-7 pl-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-px bg-muted-teal"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Βιογραφικό &amp; Επιστημονική Παρουσία</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-primary text-balance">
+            Δρ. Σοφία Καραγεωργοπούλου
+          </h1>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="title-lg" class="font-title text-title-lg text-secondary">
+              Παθολόγος – Ογκολόγος, MD, PhD
+            </p>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">
+              Ιδρύτρια &amp; Διευθύντρια Γ΄ Κλινικής Παθολογικής Ογκολογίας – ΙΑΣΩ Γενική Κλινική
+            </p>
+          </div>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface max-w-prose text-pretty pt-gutter-xs">
+            Εξατομικευμένη ογκολογική φροντίδα με επιστημονική ακρίβεια και σεβασμό στον άνθρωπο. Η κλινική της πρακτική συνδυάζει τη διεθνή ερευνητική εμπειρία, την ιατρική ακριβείας και τη σταθερή ανθρώπινη στήριξη σε κάθε στάδιο της θεραπείας.
+          </p>
+
+          <div class="pt-gutter-sm flex items-center gap-gutter-md">
+            <a href="../contact-desktop/ContactDesktop.html#appointment" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Κλείστε ραντεβού</span>
+            </a>
+            <a href="https://www.iaso.gr/geniki-kliniki/ypiresies/ogkologiko-kentro/pathologiki-ogkologia-ximeiotherapeia/g-kliniki" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-secondary underline">
+              <span>Προφίλ στο ΙΑΣΩ</span>
+              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 Structured Profile Sections -->
+    <section class="py-section-lg bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-4 flex flex-col gap-gutter-md sticky top-24">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Πλήρες Προφίλ</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">
+            Ακαδημαϊκή &amp; Κλινική Διαδρομή
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Συνεχής κλινική εξειδίκευση, διδακτορική έρευνα στον γυναικολογικό καρκίνο και ίδρυση της Γ΄ Κλινικής Παθολογικής Ογκολογίας στο ΙΑΣΩ.
+          </p>
+          <nav aria-label="Ενότητες βιογραφικού" class="bg-surface-container-low rounded-md p-gutter-md border border-outline-variant/40 flex flex-col gap-gutter-xs">
+            <a href="#bio" class="font-label text-label-md text-primary hover:text-secondary py-1">1. Βιογραφικό</a>
+            <a href="#education" class="font-label text-label-md text-primary hover:text-secondary py-1">2. Ακαδημαϊκή Εκπαίδευση</a>
+            <a href="#specialization" class="font-label text-label-md text-primary hover:text-secondary py-1">3. Ιατρική Εξειδίκευση</a>
+            <a href="#career" class="font-label text-label-md text-primary hover:text-secondary py-1">4. Επαγγελματική Πορεία</a>
+            <a href="#research" class="font-label text-label-md text-primary hover:text-secondary py-1">5. Επιστημονικό &amp; Ερευνητικό Έργο</a>
+            <a href="#societies" class="font-label text-label-md text-primary hover:text-secondary py-1">6. Επιστημονικές Εταιρείες</a>
+            <a href="#philosophy" class="font-label text-label-md text-primary hover:text-secondary py-1">7. Φιλοσοφία &amp; Προσέγγιση</a>
+          </nav>
+        </div>
+
+        <div class="col-span-8 flex flex-col gap-gutter-lg">
+          <!-- 1. Βιογραφικό -->
+          <article id="bio" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Βιογραφικό</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Κλινική Ηγεσία &amp; Εξατομικευμένη Φροντίδα</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Η Δρ. Σοφία Καραγεωργοπούλου, MD, PhD, είναι Παθολόγος – Ογκολόγος, Διδάκτωρ της Ιατρικής Σχολής του Εθνικού και Καποδιστριακού Πανεπιστημίου Αθηνών (ΕΚΠΑ) και Ιδρύτρια και Διευθύντρια της Γ΄ Κλινικής Παθολογικής Ογκολογίας του ΙΑΣΩ Γενική Κλινική από το 2019. Με συνεχή κλινική παρουσία στον Όμιλο ΙΑΣΩ από το 2011, εστιάζει στην ογκολογία του μαστού, τον γυναικολογικό καρκίνο, τους συμπαγείς όγκους και την ιατρική ακριβείας.
+            </p>
+          </article>
+
+          <!-- 2. Ακαδημαϊκή Εκπαίδευση -->
+          <article id="education" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Ακαδημαϊκή Εκπαίδευση</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Πανεπιστημιακές Σπουδές &amp; Διδακτορικό</h3>
+            <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-muted-teal text-title-md mt-0.5" aria-hidden="true">school</span>
+                <span><strong>Διδάκτωρ Ιατρικής Σχολής ΕΚΠΑ (PhD):</strong> Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών, με ερευνητική εστίαση στον γυναικολογικό καρκίνο.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-muted-teal text-title-md mt-0.5" aria-hidden="true">school</span>
+                <span><strong>Πτυχίο Ιατρικής (MD):</strong> Ιατρική Σχολή του Πανεπιστημίου του Pécs (University of Pécs), Ουγγαρία.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- 3. Ιατρική Εξειδίκευση -->
+          <article id="specialization" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Ιατρική Εξειδίκευση</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Νοσοκομειακή Εκπαίδευση &amp; Διεθνής Πιστοποίηση</h3>
+            <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-muted-teal text-title-md mt-0.5" aria-hidden="true">medical_services</span>
+                <span><strong>Ειδίκευση στην Παθολογική Ογκολογία:</strong> Πανεπιστημιακό Γενικό Νοσοκομείο «Αττικόν».</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-muted-teal text-title-md mt-0.5" aria-hidden="true">public</span>
+                <span><strong>Κλινική Μετεκπαίδευση στο Εξωτερικό:</strong> The Christie Hospital NHS, Μάντσεστερ, Ηνωμένο Βασίλειο.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-muted-teal text-title-md mt-0.5" aria-hidden="true">verified</span>
+                <span><strong>Ευρωπαϊκή Πιστοποίηση ESMO:</strong> Επιτυχής συμμετοχή στις εξετάσεις πιστοποίησης της European Society for Medical Oncology το 2011.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- 4. Επαγγελματική Πορεία -->
+          <article id="career" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Επαγγελματική Πορεία</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Χρονολόγιο Κλινικής Διαδρομής</h3>
+            <div class="flex flex-col gap-gutter-md border-l-2 border-muted-teal/40 pl-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">2019 – Σήμερα</span>
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-primary">Ιδρύτρια &amp; Διευθύντρια Γ΄ Κλινικής Παθολογικής Ογκολογίας — ΙΑΣΩ Γενική Κλινική</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Ίδρυση και διεύθυνση της Γ΄ Κλινικής Παθολογικής Ογκολογίας, με έμφαση στα διεπιστημονικά ογκολογικά συμβούλια, την ιατρική ακριβείας και τη συμμετοχή σε κλινικές μελέτες.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">2011 – Σήμερα</span>
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-primary">Συνεργασία με τον Όμιλο ΙΑΣΩ</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Πολυετής κλινική και επιστημονική παρουσία στο Ογκολογικό Κέντρο του ΙΑΣΩ, με αδιάλειπτη φροντίδα ασθενών με συμπαγείς όγκους, καρκίνο μαστού και γυναικολογικό καρκίνο.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">2011</span>
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-primary">Πιστοποίηση ESMO &amp; Κλινική Εμπειρία στο Ηνωμένο Βασίλειο</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Απόκτηση της ευρωπαϊκής διαπίστευσης ESMO μετά την κλινική εκπαίδευση στο The Christie Hospital NHS (Μάντσεστερ) και την ειδίκευση στο ΠΓΝ «Αττικόν».
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Επιστημονικό & Ερευνητικό Έργο -->
+          <article id="research" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Επιστημονικό &amp; Ερευνητικό Έργο</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Δημοσιεύσεις &amp; Ερευνητική Παρουσία</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Ενεργή συμμετοχή σε διεθνείς και ελληνικές επιστημονικές δημοσιεύσεις, κλινικές μελέτες και ογκολογικά συνέδρια. Οι δημοσιευμένες εργασίες είναι διαθέσιμες στα διεθνή ευρετήρια PubMed και ResearchGate.
+            </p>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <a href="https://www.researchgate.net/profile/Sofia-Karageorgopoulou" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container text-primary hover:bg-surface-container-high font-label text-label-md">
+                <span>ResearchGate Profile</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+              </a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/40805239/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/50 text-primary hover:bg-surface-container font-label text-label-md">
+                <span>PubMed (PMID: 40805239)</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+              </a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/24010542/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/50 text-primary hover:bg-surface-container font-label text-label-md">
+                <span>PubMed (PMID: 24010542)</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+              </a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/40359872/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant/50 text-primary hover:bg-surface-container font-label text-label-md">
+                <span>PubMed (PMID: 40359872)</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Επιστημονικές Εταιρείες -->
+          <article id="societies" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-md p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Επιστημονικές Εταιρείες</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Μέλος Ελληνικών &amp; Διεθνών Οργανισμών</h3>
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-xs">
+              <div class="bg-surface-container-low rounded p-gutter-md border border-outline-variant/40">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-primary">ΕΟΠΕ (HeSMO)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Εταιρεία Ογκολόγων Παθολόγων Ελλάδας</p>
+              </div>
+              <div class="bg-surface-container-low rounded p-gutter-md border border-outline-variant/40">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-primary">ESMO</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">European Society for Medical Oncology</p>
+              </div>
+              <div class="bg-surface-container-low rounded p-gutter-md border border-outline-variant/40">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-primary">HeCOG</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ελληνική Συνεργαζόμενη Ογκολογική Ομάδα</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Φιλοσοφία και Προσέγγιση -->
+          <article id="philosophy" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-primary text-on-primary rounded-md p-gutter-xl flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-container">Φιλοσοφία και Προσέγγιση</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">«Εξατομικευμένη ογκολογική φροντίδα με επιστημονική ακρίβεια και σεβασμό στον άνθρωπο.»</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/85 text-pretty">
+              Κάθε θεραπευτική απόφαση βασίζεται στη σύγχρονη μοριακή και κλινική τεκμηρίωση, στη διεπιστημονική συνεργασία και στον ουσιαστικό διάλογο με τον ασθενή και τους οικείους του, με στόχο τόσο την αποτελεσματικότητα όσο και τη διατήρηση της ποιότητας ζωής.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-on-primary border-t border-on-primary/10">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-section-sm grid grid-cols-12 gap-gutter-xl">
+      <div class="col-span-5 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">Δρ. Σοφία Καραγεωργοπούλου</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">
+          Παθολόγος – Ογκολόγος | MD, PhD<br>
+          Ιδρύτρια &amp; Διευθύντρια Γ΄ Κλινικής Παθολογικής Ογκολογίας – ΙΑΣΩ
+        </p>
+      </div>
+
+      <div class="col-span-3 flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-secondary-container mb-gutter-xs">Πλοήγηση</span>
+        <a href="../home-desktop/HomepageDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Αρχική</a>
+        <a href="../physician-desktop/PhysicianDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Η Ιατρός</a>
+        <a href="../expertise-desktop/ExpertiseDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Τομείς Εξειδίκευσης</a>
+        <a href="../approaches-desktop/ApproachesDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Θεραπευτικές Προσεγγίσεις</a>
+        <a href="../articles-desktop/ArticlesDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Ενημέρωση &amp; Άρθρα</a>
+        <a href="../contact-desktop/ContactDesktop.html" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary">Επικοινωνία</a>
+      </div>
+
+      <div class="col-span-4 flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-secondary-container mb-gutter-xs">Επικοινωνία &amp; Νομικά</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">Λεωφ. Κηφισίας 37–39, 151 23 Μαρούσι</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">
+          Γραμματεία: <a href="tel:2106383017" class="hover:text-on-primary underline">210 638 3017</a> · Κινητό: <a href="tel:6977694475" class="hover:text-on-primary underline">6977 694475</a>
+        </p>
+        <div class="flex flex-wrap gap-gutter-md pt-gutter-sm">
+          <a href="../contact-desktop/ContactDesktop.html#privacy" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary underline">Πολιτική Απορρήτου</a>
+          <a href="../contact-desktop/ContactDesktop.html#cookies" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary underline">Πολιτική Cookies</a>
+          <a href="../contact-desktop/ContactDesktop.html#disclaimer" class="font-body text-body-sm text-on-primary/80 hover:text-on-primary underline">Ιατρική Αποποίηση Ευθύνης</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-on-primary/15">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-md">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary/70">
+          Το ενημερωτικό ιατρικό περιεχόμενο δεν υποκαθιστά την εξατομικευμένη ιατρική συμβουλή.
+        </p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary/70 shrink-0">
+          Built by MasterEat – Digital Growth &amp; Web Solutions
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

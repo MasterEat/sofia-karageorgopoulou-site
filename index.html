@@ -110,6 +110,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <meta name="robots" content="noindex,nofollow">
 <link rel="stylesheet" href="responsive.css">
 <script defer src="responsive.js"></script>
+<style>@media (max-width:1023px){#hero > .absolute > div[aria-hidden="true"]{background:linear-gradient(90deg,rgba(248,246,242,.96),rgba(248,246,242,.82)) !important}}</style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
@@ -142,7 +143,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <section id="hero" class="relative overflow-hidden bg-surface-container-low">
       <div class="absolute inset-0">
         <img src="images/Glassy_Cells_and_DNA_Helix.webp" alt="Εικαστική απεικόνιση κυττάρων και διπλής έλικας DNA" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-right">
-        <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/90 to-surface/35"></div>
+        <div class="absolute inset-0" aria-hidden="true" style="background:linear-gradient(90deg, #F8F6F2 0%, rgba(248,246,242,.96) 24%, rgba(248,246,242,.82) 43%, rgba(248,246,242,.25) 68%, rgba(248,246,242,0) 100%)"></div>
       </div>
 
       <div class="relative max-w-7xl mx-auto px-gutter-xl py-section-lg grid grid-cols-12 items-center">

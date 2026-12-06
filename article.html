@@ -107,18 +107,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
     html { scroll-behavior: smooth; }
   </style>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="responsive.css">
+<script defer src="responsive.js"></script>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
   <!-- Header & Navigation -->
-  <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant/50">
+  <header class="site-header sticky top-0 z-50 bg-surface border-b border-outline-variant/50">
     <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-md">
       <a href="index.html" class="flex flex-col shrink-0 group">
         <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary group-hover:text-secondary transition-colors duration-state-change">Δρ. Σοφία Καραγεωργοπούλου</span>
         <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Παθολόγος – Ογκολόγος | MD, PhD</span>
       </a>
 
-      <nav aria-label="Κύρια πλοήγηση" class="flex items-center gap-gutter-lg">
+      <nav aria-label="Κύρια πλοήγηση" class="site-desktop-nav flex items-center gap-gutter-lg">
         <a href="index.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Αρχική</a>
         <a href="about.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Η Ιατρός</a>
         <a href="expertise.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Τομείς Εξειδίκευσης</a>
@@ -127,11 +130,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="contact.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change whitespace-nowrap">Επικοινωνία</a>
       </nav>
 
-      <a href="contact.html#appointment" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change shrink-0 whitespace-nowrap">
+      <a href="contact.html#appointment" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="site-header-cta inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary hover:bg-secondary transition-colors duration-state-change shrink-0 whitespace-nowrap">
         <span data-design-text-token="label-lg" class="font-label text-label-lg">Κλείστε ραντεβού</span>
       </a>
-    </div>
-  </header>
+    <button type="button" class="site-menu-toggle" aria-label="Μενού πλοήγησης" aria-controls="site-mobile-nav" aria-expanded="false"><span class="material-symbols-outlined" aria-hidden="true">menu</span></button></div><nav id="site-mobile-nav" class="site-mobile-nav" aria-label="Πλοήγηση κινητού και tablet" hidden><a class="font-label text-label-lg text-on-surface-variant" href="index.html">Αρχική</a><a class="font-label text-label-lg text-on-surface-variant" href="about.html">Η Ιατρός</a><a class="font-label text-label-lg text-on-surface-variant" href="expertise.html">Τομείς Εξειδίκευσης</a><a class="font-label text-label-lg text-on-surface-variant" href="treatments.html">Θεραπευτικές Προσεγγίσεις</a><a class="font-label text-label-lg text-on-surface-variant" href="articles.html" aria-current="page">Ενημέρωση &amp; Άρθρα</a><a class="font-label text-label-lg text-on-surface-variant" href="contact.html">Επικοινωνία</a><a class="font-label text-label-lg text-primary font-semibold" href="contact.html#appointment">Κλείστε ραντεβού</a></nav></header>
 
   <main class="flex-1">
     <!-- Article Hero / Header -->
